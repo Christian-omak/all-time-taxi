@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALL TIME TAXI | Premium Transportation</title>
+<meta name="description" content="Premium taxi and private transportation, available 24/7. Book standard or VIP rides.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>.loader{display:none}</style></noscript>
+</head>
+<body>
+<div class="loader" id="loader"><div class="ld-panel p1"></div><div class="ld-panel p2"></div><div class="ld-in"><span class="ld-logo">ALL TIME TAXI</span><span class="ld-count" id="ldCount">0</span><i class="ld-line" id="ldLine"></i></div></div>
+<svg width="0" height="0" style="position:absolute"><symbol id="car" viewBox="0 0 240 80"><path d="M8 58c0-8 4-12 14-14l30-6 24-20c4-3 8-4 14-4h54c8 0 12 2 18 8l16 16 28 6c8 2 12 6 12 14v6H8z" fill="currentColor" opacity=".9"/><circle cx="64" cy="62" r="13" fill="#080808" stroke="currentColor" stroke-width="3"/><circle cx="184" cy="62" r="13" fill="#080808" stroke="currentColor" stroke-width="3"/></symbol></svg>
+
+<header class="nav" id="nav">
+<a href="#home" class="logo">ALL TIME <b>TAXI</b></a>
+<nav id="menu"><a href="#about">About</a><a href="#services">Services</a><a href="#fleet">Fleet</a><a href="#why">Why us</a><a href="#contact">Contact</a><a href="#book" class="btn sm">Book a ride</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-bg" id="heroBg"></div><canvas id="gl" aria-hidden="true"></canvas>
+<svg class="route" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path id="routePath" d="M-20 520 C 250 520, 300 200, 600 300 S 950 460, 1220 120"/></svg><i class="dot" id="routeDot"></i>
+<div class="hero-in">
+<h1>YOUR JOURNEY.<br>OUR PRIORITY.</h1>
+<p>Premium transportation. Exceptional service. Anytime, anywhere.</p>
+<div class="actions"><a href="#book" class="btn">BOOK YOUR RIDE</a><a href="#contact" class="btn ghost">CONTACT US</a></div>
+<div class="live"><span id="pulse" aria-hidden="true"></span>Available 24/7</div>
+</div>
+<svg class="hero-car"><use href="#car"/></svg>
+</section>
+
+<section id="about" class="sec split">
+<div class="photo" style="--img:url(../images/about.jpg)"><svg><use href="#car"/></svg></div>
+<div>
+<h2>Arrive the way you deserve to.</h2>
+<p>ALL TIME TAXI is a private transportation company built on four promises: reliability, comfort, professionalism and safety. Every ride is handled with the care of a personal chauffeur, from a quick city trip to a long-distance transfer.</p>
+<ul class="ticks"><li>Punctual, every time</li><li>Clean, comfortable vehicles</li><li>Courteous, professional drivers</li><li>Safe, careful driving</li></ul>
+</div>
+</section>
+
+<section id="services" class="sec dark">
+<h2>Our services</h2>
+<div class="grid" id="serviceGrid">
+<article class="card tilt"><h3>Airport transfers</h3><p>Smooth pickups and drop-offs, timed to your flight.</p><button data-service="Airport Transfer">Book this</button></article>
+<article class="card tilt"><h3>Private transportation</h3><p>Your own car and driver for any occasion.</p><button data-service="Private Transportation">Book this</button></article>
+<article class="card tilt"><h3>City-to-city transfers</h3><p>Comfortable long-distance rides at a fixed, agreed price.</p><button data-service="City-to-City Transfer">Book this</button></article>
+<article class="card tilt"><h3>Business &amp; corporate travel</h3><p>Discreet, dependable rides for meetings and teams.</p><button data-service="Business Travel">Book this</button></article>
+<article class="card tilt"><h3>Personal chauffeur</h3><p>A dedicated driver for the hour, the day or the week.</p><button data-service="Personal Chauffeur">Book this</button></article>
+<article class="card tilt"><h3>24/7 taxi service</h3><p>Day or night, a ride is always one message away.</p><button data-service="24/7 Taxi">Book this</button></article>
+</div>
+</section>
+
+<section id="fleet" class="sec">
+<h2>Our fleet</h2>
+<div class="fleet">
+<article class="car" style="--img:url(../images/economy.jpg)"><svg><use href="#car"/></svg><div><h3>Economy</h3><p>Clean, efficient and affordable for everyday trips.</p><small>Up to 4 passengers · 2 suitcases</small></div></article>
+<article class="car" style="--img:url(../images/business.jpg)"><svg><use href="#car"/></svg><div><h3>Business Class</h3><p>Spacious sedans for work and airport travel.</p><small>Up to 4 passengers · 3 suitcases</small></div></article>
+<article class="car" style="--img:url(../images/luxury.jpg)"><svg><use href="#car"/></svg><div><h3>Luxury (VIP)</h3><p>Premium vehicles with first-class comfort and service.</p><small>Up to 3 passengers · 3 suitcases</small></div></article>
+</div>
+</section>
+
+<section id="book" class="sec dark">
+<h2>Book a ride</h2>
+<form id="bookForm" novalidate>
+<div class="switch" role="radiogroup" aria-label="Ride type"><label><input type="radio" name="type" value="Standard" checked><span>Standard</span></label><label><input type="radio" name="type" value="VIP"><span>VIP</span></label></div>
+<div class="fields">
+<label>Full name<input name="name" autocomplete="name" required></label>
+<label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+<label>Pickup location<input name="pickup" required></label>
+<label>Destination<input name="dest" required></label>
+<label>Pickup date<input name="date" type="date" required></label>
+<label>Pickup time<input name="time" type="time" required></label>
+<label>Passengers<input name="pax" type="number" min="1" max="8" value="1" required></label>
+<label>Vehicle preference<select name="vehicle"><option>Economy</option><option>Business Class</option><option>Luxury</option></select></label>
+<label class="full">Additional notes<textarea name="notes" rows="3"></textarea></label>
+</div>
+<p class="err" id="formErr" role="alert"></p>
+<button class="btn" type="submit">BOOK NOW</button>
+</form>
+</section>
+
+<section id="why" class="sec">
+<h2>Why choose us</h2>
+<div class="why">
+<div><h3>Available 24/7</h3><p>We answer day and night.</p></div>
+<div><h3>Professional drivers</h3><p>Trained, courteous and discreet.</p></div>
+<div><h3>Comfortable vehicles</h3><p>Clean, modern and well maintained.</p></div>
+<div><h3>On-time pickups</h3><p>We arrive early, never late.</p></div>
+<div><h3>Reliable service</h3><p>The same high standard on every ride.</p></div>
+<div><h3>Easy reservations</h3><p>Book in under a minute on WhatsApp.</p></div>
+</div>
+</section>
+
+<section id="contact" class="sec dark">
+<h2>Contact</h2>
+<div class="contact">
+<a class="btn" id="waBtn" href="#">WhatsApp us</a>
+<p>Phone: <a id="phoneLink" href="#"></a></p>
+<p>Email: <a id="mailLink" href="#"></a></p>
+<p>Instagram: <a id="igLink" href="#" target="_blank" rel="noopener">@alltimetaxi.lb</a></p>
+<p id="loc"></p>
+</div>
+</section>
+
+<footer>© <span id="yr"></span> ALL TIME TAXI. All rights reserved.</footer>
+<button class="top" id="top" aria-label="Back to top">↑</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" onerror="this.onerror=null;document.write('<scr'+'ipt src=https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js></scr'+'ipt>')"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" onerror="this.onerror=null;document.write('<scr'+'ipt src=https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js></scr'+'ipt>')"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" onerror="this.onerror=null;document.write('<scr'+'ipt src=https://unpkg.com/lenis@1.1.13/dist/lenis.min.js></scr'+'ipt>')"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" onerror="this.onerror=null;document.write('<scr'+'ipt src=https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js></scr'+'ipt>')"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" onerror="this.onerror=null;document.write('<scr'+'ipt src=https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js></scr'+'ipt>')"></script>
+<script src="js/lottie-pulse.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
